@@ -68,11 +68,6 @@
     <tr>
       <td><code>Holdout_Tests_DRAFT.xlsx</code></td>
       <td>12 labeled tickets held back for final evaluation.</td>
-    </tr>
-    <tr>
-      <td><code>Architecture_Documentation_FINAL.docx</code></td>
-      <td>Architecture, evaluation, and risk documentation.</td>
-    </tr>
     <tr>
   </tbody>
 </table>
