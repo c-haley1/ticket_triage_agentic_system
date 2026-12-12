@@ -58,7 +58,7 @@
       <td>Main notebook containing the system, evaluation, holdout run, red-team tests, bias and failure tests, experiments, and value estimate.</td>
     </tr>
     <tr>
-      <td><code>Knowl.xlsx</code></td>
+      <td><code>Knowledge_Base_v3.xlsx</code></td>
       <td>Glossary, routing rules, checklists, priority rules, agent rules, ticket types, and team map.</td>
     </tr>
     <tr>
@@ -74,21 +74,6 @@
       <td>Architecture, evaluation, and risk documentation.</td>
     </tr>
     <tr>
-      <td><code>Demo_Script.docx</code></td>
-      <td>Script for the recorded demonstration.</td>
-    </tr>
-    <tr>
-      <td><code>requirements.txt</code></td>
-      <td>Python dependencies.</td>
-    </tr>
-    <tr>
-      <td><code>.env.example</code></td>
-      <td>Example environment configuration.</td>
-    </tr>
-    <tr>
-      <td><code>.gitignore</code></td>
-      <td>Excludes sensitive files and generated artifacts.</td>
-    </tr>
   </tbody>
 </table>
 
